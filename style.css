@@ -1,0 +1,426 @@
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --preto: #111111;
+    --cinza: #202020;
+    --amarelo: #f2c500;
+    --branco: #ffffff;
+    --fundo: #f5f5f5;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--preto);
+    background-color: var(--branco);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* CABEÇALHO */
+.cabecalho {
+    background-color: var(--preto);
+    color: var(--branco);
+    min-height: 75px;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: var(--branco);
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--amarelo);
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.menu a {
+    color: var(--branco);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: var(--amarelo);
+}
+
+.botao-menu {
+    display: none;
+    background: none;
+    color: var(--amarelo);
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* DESTAQUE INICIAL */
+.inicio {
+    min-height: 570px;
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+    color: var(--branco);
+    background: linear-gradient(90deg, rgba(0,0,0,0.92), rgba(0,0,0,0.48)),
+                url("https://placehold.co/1600x800/222222/f2c500?text=Espaço+Vanessa+Martins") center/cover;
+}
+
+.inicio-conteudo {
+    max-width: 650px;
+}
+
+.subtitulo {
+    color: #bd9900;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.inicio .subtitulo {
+    color: var(--amarelo);
+}
+
+.inicio h1 {
+    font-size: 52px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.inicio h1 span {
+    color: var(--amarelo);
+}
+
+.inicio-conteudo > p:not(.subtitulo) {
+    max-width: 520px;
+    margin-bottom: 30px;
+    color: #eeeeee;
+}
+
+.botao {
+    display: inline-block;
+    background-color: var(--amarelo);
+    color: var(--preto);
+    padding: 14px 25px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border: 2px solid var(--amarelo);
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: transparent;
+    color: var(--amarelo);
+}
+
+/* SEÇÕES */
+.secao {
+    padding: 80px 8%;
+}
+
+.secao h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.centralizado,
+.titulo-centralizado,
+.texto-centralizado {
+    text-align: center;
+}
+
+.titulo-centralizado {
+    margin-bottom: 35px;
+}
+
+.texto-centralizado {
+    max-width: 650px;
+    margin: -20px auto 35px;
+    color: #666666;
+}
+
+/* SOBRE */
+.sobre {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+}
+
+.texto-sobre,
+.imagem-sobre {
+    flex: 1;
+    
+}
+
+.imagem-sobre{
+    border-style: solid;
+    border-radius: 10px;
+}
+
+.texto-sobre p:not(.subtitulo) {
+    color: #555555;
+    margin-bottom: 15px;
+}
+
+.imagem-sobre img {
+    width: 100%;
+    display: block;
+    border-radius: 5px;
+}
+
+/* SERVIÇOS */
+.servicos {
+    background-color: var(--fundo);
+}
+
+.cartoes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.cartao {
+    background-color: var(--branco);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.cartao img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.cartao-conteudo {
+    padding: 23px;
+}
+
+.cartao h3 {
+    margin-bottom: 10px;
+    font-size: 19px;
+}
+
+.cartao p {
+    color: #666666;
+    font-size: 14px;
+}
+
+.aviso-precos {
+    text-align: center;
+    margin: 30px auto 0;
+    max-width: 800px;
+    font-size: 14px;
+    color: #555555;
+}
+
+/* GALERIA */
+.grade-galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.grade-galeria img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* DEPOIMENTOS */
+.depoimentos {
+    background-color: var(--fundo);
+}
+
+.cartoes-depoimentos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.depoimento {
+    background-color: var(--branco);
+    border-left: 4px solid var(--amarelo);
+    padding: 25px;
+}
+
+.depoimento p {
+    color: #555555;
+    margin-bottom: 18px;
+    font-style: italic;
+}
+
+.depoimento h3 {
+    font-size: 15px;
+}
+
+/* PROMOÇÕES */
+.promocoes {
+    background-color: var(--amarelo);
+    padding: 55px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.promocoes .subtitulo {
+    color: #554500;
+}
+
+.promocoes h2 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.botao-escuro {
+    background-color: var(--preto);
+    color: var(--branco);
+    border-color: var(--preto);
+    white-space: nowrap;
+}
+
+.botao-escuro:hover {
+    color: var(--preto);
+    border-color: var(--preto);
+}
+
+/* CONTATO */
+.informacoes-contato {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    text-align: center;
+    margin: 45px 0;
+}
+
+.informacoes-contato h3 {
+    margin: 8px 0;
+}
+
+.informacoes-contato p {
+    color: #666666;
+}
+
+.icone {
+    color: #b18f00;
+    font-size: 30px;
+}
+
+.contato {
+    text-align: center;
+}
+
+/* RODAPÉ */
+.rodape {
+    background-color: var(--preto);
+    color: var(--branco);
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.rodape p {
+    color: #cccccc;
+    margin-top: 8px;
+}
+
+.direitos {
+    font-size: 12px;
+    margin-top: 22px !important;
+}
+
+/* CELULAR E TABLET */
+@media (max-width: 850px) {
+    .botao-menu {
+        display: block;
+    }
+
+    .cabecalho {
+        flex-wrap: wrap;
+    }
+
+    .menu {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        padding: 15px 0;
+    }
+
+    .menu.aberto {
+        display: flex;
+    }
+
+    .sobre {
+        flex-direction: column;
+    }
+
+    .cartoes,
+    .grade-galeria,
+    .cartoes-depoimentos {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .promocoes {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 550px) {
+    .inicio {
+        min-height: 500px;
+        padding: 75px 7%;
+    }
+
+    .inicio h1 {
+        font-size: 38px;
+    }
+
+    .secao {
+        padding: 60px 7%;
+    }
+
+    .secao h2 {
+        font-size: 28px;
+    }
+
+    .cartoes,
+    .grade-galeria,
+    .cartoes-depoimentos,
+    .informacoes-contato {
+        grid-template-columns: 1fr;
+    }
+
+    .grade-galeria img {
+        height: 230px;
+    }
+
+    .promocoes {
+        padding: 45px 7%;
+    }
+
+    .promocoes h2 {
+        font-size: 25px;
+    }
+}
